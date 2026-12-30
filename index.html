@@ -238,7 +238,7 @@
     flex-shrink: 0;
     margin-top: 2px;
   }
-  .memo-text { color: #1f2937; word-break: keep-all; }
+  .memo-text { color: #1f2937; min-width: 0; flex: 1 1 auto; overflow-wrap: anywhere; word-break: break-word; }
 
   /* Budget Cards */
   .budget-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-bottom: 12px; }
@@ -1129,7 +1129,7 @@
               </article>
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.29.ver).xlsx</code> / 1차(1. 8.) 일괄 선정 목표 · 실물 샘플 및 나라장터 규격서 최종 대조 필수.
+    ※ 1차(1. 8.) 일괄 선정 목표 · 실물 샘플 및 나라장터 규격서 최종 대조 필수.
   </p>
 </section>
 
@@ -1333,7 +1333,7 @@
               </article>
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.29.ver).xlsx</code> / 1차(1. 8.) 일괄 선정 목표 · 실물 샘플 및 나라장터 규격서 최종 대조 필수.
+    ※ 1차(1. 8.) 일괄 선정 목표 · 실물 샘플 및 나라장터 규격서 최종 대조 필수.
   </p>
 </section>
 
@@ -1357,12 +1357,11 @@
   
           <div class="memo-box">
             <span class="memo-tag">협의 메모</span>
-            <div class="memo-text">나무색 선호. 실측 가로 680(기둥 앞 640)cm에 800mm 2단 6개(480cm)+청소함·분리수거함 (현황 시트 메모: 하나로OA 병기)</div>
+            <div class="memo-text">나무색 선호. 실측 가로 680(기둥 앞 640)cm에 800mm 2단 6개(480cm)+청소함·분리수거함 · 일반형 D400~450mm 비교(한성넥스 제외·하나로OA 추가)</div>
           </div>
         
   <div class="vendor-grid">
-    
-              <article class="vendor-card" data-item="3" data-vendor="A업체">
+    <article class="vendor-card" data-item="3" data-vendor="A업체">
                 <div class="vc-top">
                   <span class="vc-badge">A업체</span>
                   <span class="st-pill st-ok">공개 사양</span>
@@ -1397,8 +1396,7 @@
                   </details>
                 </div>
               </article>
-            
-              <article class="vendor-card" data-item="3" data-vendor="B업체">
+    <article class="vendor-card" data-item="3" data-vendor="B업체">
                 <div class="vc-top">
                   <span class="vc-badge">B업체</span>
                   <span class="st-pill st-ok">공개 사양</span>
@@ -1433,46 +1431,9 @@
                   </details>
                 </div>
               </article>
-            
-              <article class="vendor-card" data-item="3" data-vendor="C업체">
+    <article class="vendor-card" data-item="3" data-vendor="C업체">
                 <div class="vc-top">
                   <span class="vc-badge">C업체</span>
-                  <span class="st-pill st-ok">공개 사양</span>
-                </div>
-                
-                <div class="vc-img-slot has-photo" data-zoom-title="학생용 사물함 · 한성넥스" title="누르면 크게 보기">
-                  <img src="data:image/jpeg;base64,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" alt="학생용 사물함 한성넥스 E-CL-J202-4" loading="lazy">
-                </div>
-                <div class="vc-body">
-                  <div class="vc-name">한성넥스</div>
-                  <div class="vc-model">E-CL-J202-4</div>
-                  <dl class="vc-meta">
-                    <div><dt>식별번호</dt><dd class="mono">25555005</dd></div>
-                    <div><dt>단가</dt><dd class="price-val">323,000원</dd></div>
-                    <div><dt>예상 합계</dt><dd class="est-val">54,264,000원</dd></div>
-                  </dl>
-                  <div class="vc-specs-box">
-                    <div class="vc-specs-title">핵심 사양</div>
-                    <ul class="vc-specs-list">
-                      <li><span class="sp-k">규격</span><span class="sp-v">800 × 420 × 1,200 mm</span></li><li><span class="sp-k">구성</span><span class="sp-v">선반 4단 · 4인용 여닫이형</span></li><li><span class="sp-k">재질</span><span class="sp-v">파티클보드(PB) · 자물쇠걸이형</span></li><li><span class="sp-k">인증</span><span class="sp-v">우수조달물품 · 인증 7종(세부 확인)</span></li>
-                    </ul>
-                  </div>
-                  <details class="vc-details">
-                    <summary>상세 비교 펼치기</summary>
-                    <ul class="vc-detail-list">
-                      <li><strong>계약·구분</strong>: 제3자단가계약 · 우수조달물품 · 중소기업(중소기업자간경쟁제품)</li>
-                      <li><strong>계약번호·납기</strong>: R25TA00132160-02-227 · 납품요구일로부터 30일(조달수수료 별도)</li>
-                      <li><strong>세부 속성</strong>: 학교·교실·복도 등, 이름표꽂이 유 / 옷걸이봉·거울·사진꽂이 무</li>
-                      <li><strong>비고</strong>: 원산지 대한민국 · 공급지역 전지역(제주제외) · 기둥 앞 640cm 배치 가능 여부 확인</li>
-                    </ul>
-                    <div class="vc-source">출처: 나라장터 종합쇼핑몰(물품식별번호 25555005, 2026. 12. 28. 확인)</div>
-                  </details>
-                </div>
-              </article>
-            
-              <article class="vendor-card" data-item="3" data-vendor="D업체">
-                <div class="vc-top">
-                  <span class="vc-badge">D업체</span>
                   <span class="st-pill" style="background:#dbeafe;color:#1e40af;border:1px solid #93c5fd;">★ 우수조달 2022081</span>
                 </div>
                 <div class="vc-img-slot has-photo" data-zoom-title="3번 · D업체 (주)야흥금속 YHSL-402" title="누르면 크게 보기">
@@ -1501,10 +1462,9 @@
                   </details>
                 </div>
               </article>
-            
-              <article class="vendor-card" data-item="3" data-vendor="E업체">
+    <article class="vendor-card" data-item="3" data-vendor="D업체">
                 <div class="vc-top">
-                  <span class="vc-badge">E업체</span>
+                  <span class="vc-badge">D업체</span>
                   <span class="st-pill" style="background:#dbeafe;color:#1e40af;border:1px solid #93c5fd;">★ 우수조달 2020211</span>
                 </div>
                 <div class="vc-img-slot has-photo" data-zoom-title="3번 · E업체 바네스(vanes) vns-85522" title="누르면 크게 보기">
@@ -1533,10 +1493,46 @@
                   </details>
                 </div>
               </article>
-            
+    <article class="vendor-card" data-item="3" data-vendor="E업체">
+                <div class="vc-top">
+                  <span class="vc-badge">E업체</span>
+                  <span class="st-pill st-check">대조 필요</span>
+                </div>
+                <div class="vc-img-slot">
+                  <span style="font-size:12px;font-weight:700;color:#475569;">제품 사진 추후 추가</span>
+                  <span style="font-size:10.5px;color:#64748b;">나라장터 22700374 조회 시 삽입</span>
+                </div>
+                <div class="vc-name-row">
+                  <div class="vc-maker">(주)하나로오에이퍼니처</div>
+                  <div class="vc-model">HOA-L410504</div>
+                </div>
+                <dl class="vc-metrics">
+                  <div><dt>식별번호</dt><dd class="mono-val">22700374</dd></div>
+                  <div><dt>단가</dt><dd class="price-val">275,000원</dd></div>
+                  <div><dt>예상 합계</dt><dd class="est-val">46,200,000원</dd></div>
+                </dl>
+                <div class="vc-spec-box">
+                  <div class="spec-title">핵심 사양</div>
+                  <ul class="spec-list">
+                    <li><span class="sk">규격</span><span class="sv">800 × 450 × 1,050 mm</span></li>
+                    <li><span class="sk">구성</span><span class="sv">4인용 (H1050 시리즈)</span></li>
+                    <li><span class="sk">참고 단가</span><span class="sv">275,000원 (공개 조달 정보)</span></li>
+                    <li><span class="sk">확인 사항</span><span class="sv">나무색·인증·재질 대조 필요</span></li>
+                  </ul>
+                </div>
+                <details class="vc-detail">
+                  <summary>상세 비교 펼치기</summary>
+                  <ul>
+                    <li><strong>계약·인증</strong>: 나라장터 계약 구분(제3자단가/MAS)·우수조달·환경표지 여부 최종 대조 필요</li>
+                    <li><strong>색상·도어</strong>: 나무색 도어·여닫이형·잠금 방식·내부 선반 구성 확인 필요</li>
+                    <li><strong>배치 기준</strong>: 폭 800mm·깊이 450mm (기둥 앞 640cm 배치 가능 여부 확인)</li>
+                  </ul>
+                  <div class="vc-source">출처: 공개 조달 정보(물품식별번호 22700374, 2026. 12. 30. 확인 · 나라장터 최종 대조 필요)</div>
+                </details>
+              </article>
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.29.ver).xlsx</code> / 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
+    ※ 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
   </p>
 </section>
 
@@ -1560,7 +1556,7 @@
   
           <div class="memo-box">
             <span class="memo-tag">협의 메모</span>
-            <div class="memo-text">48대 통합 반영(12. 30. 확정: 일반28+교무4+교장1+행정5+도서1+보건1+영양1+컴1+교담4+과학1+영어1 = 48대, 이중 집계 없음) · <strong>12. 30. 주연테크 JA-147F5S 우선 고려 대상 반영 · 48대 통합(일반28+교무4+교장1+행정5+도서1+보건1+영양1+컴1+교담4+과학1+영어1)=83,664,000원(1억 미만 안전 · 원모어 문의 결과 1억 이상 시 2단계 경쟁 가능)</strong> · [참고] C 삼보 50대 = 98,200,000원(1억 원 직전 주의)</div>
+            <div class="memo-text"><strong>48대 통합(12. 30. 확정):</strong> 일반 28 + 교무 4 + 교장 1 + 행정 5 + 도서 1 + 보건 1 + 영양 1 + 컴 1 + 교담 4 + 과학 1 + 영어 1 · <strong>주연테크 JA-147F5S</strong> 우선 고려(83,664,000원, 1억 미만 안전 · 1억 이상 시 2단계 경쟁 가능)</div>
           </div>
         
   <div class="vendor-grid">
@@ -1617,7 +1613,7 @@
                   <dl class="vc-meta">
                     <div><dt>식별번호</dt><dd class="mono">26151314</dd></div>
                     <div><dt>단가</dt><dd class="price-val">1,733,000원</dd></div>
-                    <div><dt>예상 합계</dt><dd class="est-val">86,650,000원</dd></div>
+                    <div><dt>예상 합계</dt><dd class="est-val">83,184,000원</dd></div>
                   </dl>
                   <div class="vc-specs-box">
                     <div class="vc-specs-title">핵심 사양</div>
@@ -1628,7 +1624,7 @@
                   <details class="vc-details">
                     <summary>상세 비교 펼치기</summary>
                     <ul class="vc-detail-list">
-                      <li><strong>단가 변동 반영</strong>: 나라장터 12. 28. 조회 단가 1,733,000원 반영 완료 (기존 1,764,000원 대비 -31,000원/대, 50대 -1,550,000원)</li>
+                      <li><strong>단가 변동 반영</strong>: 나라장터 12. 28. 조회 단가 1,733,000원 반영 완료 (기존 1,764,000원 대비 -31,000원/대, 48대 -1,488,000원)</li>
                       <li><strong>계약·구분</strong>: 다수공급자계약(MAS) · 중소기업(중소기업자간경쟁제품)</li>
                       <li><strong>계약번호·납기</strong>: 0024C1303-18-179 · 납품요구일로부터 50일(조달수수료 별도)</li>
                       <li><strong>세부 속성</strong>: 캐시 24MB, LAN 1Gbps, 키보드·광마우스 포함, 복구솔루션 제공, ODD·카드리더 옵션제공</li>
@@ -1654,7 +1650,7 @@
                   <dl class="vc-meta">
                     <div><dt>식별번호</dt><dd class="mono">26149798</dd></div>
                     <div><dt>단가</dt><dd class="price-val">1,964,000원</dd></div>
-                    <div><dt>예상 합계</dt><dd class="est-val">98,200,000원</dd></div>
+                    <div><dt>예상 합계</dt><dd class="est-val">94,272,000원</dd></div>
                   </dl>
                   <div class="vc-specs-box">
                     <div class="vc-specs-title">핵심 사양</div>
@@ -1668,7 +1664,7 @@
                       <li><strong>계약·구분</strong>: 다수공급자계약(MAS) · 중소기업(중소기업자간경쟁제품)</li>
                       <li><strong>계약번호·납기</strong>: 0024C1330-22-269 · 납품요구일로부터 50일(조달수수료 별도)</li>
                       <li><strong>세부 속성</strong>: 캐시 24MB, 키보드·마우스 포함, TG 복원솔루션, ODD·카드리더 옵션제공</li>
-                      <li><strong>비고</strong>: 50대=98.2M 주의(1대 추가 시 1억 초과) · 인증 8종 · [설치비] 23709842 미설치(배송만, 1원) 주의 · 조립국 대한민국(CPU 베트남/M/B 중국)</li>
+                      <li><strong>비고</strong>: 48대=94.3M 주의(1억 미만) · 인증 8종 · [설치비] 23709842 미설치(배송만, 1원) 주의 · 조립국 대한민국(CPU 베트남/M/B 중국)</li>
                     </ul>
                     <div class="vc-source">출처: 나라장터 종합쇼핑몰(물품식별번호 26149798, 2026. 12. 28. 확인)</div>
                   </details>
@@ -1690,7 +1686,7 @@
                   <dl class="vc-meta">
                     <div><dt>식별번호</dt><dd class="mono">26058975</dd></div>
                     <div><dt>단가</dt><dd class="price-val">1,215,500원</dd></div>
-                    <div><dt>예상 합계</dt><dd class="est-val">60,775,000원</dd></div>
+                    <div><dt>예상 합계</dt><dd class="est-val">58,344,000원</dd></div>
                   </dl>
                   <div class="vc-specs-box">
                     <div class="vc-specs-title">핵심 사양</div>
@@ -1701,7 +1697,7 @@
                   <details class="vc-details">
                     <summary>상세 비교 펼치기</summary>
                     <ul class="vc-detail-list">
-                      <li>계약·구분: 다수공급자계약(MAS) · 중소기업 (강원 춘천시)</li><li>포트: USB, PS/2, DVI, D-SUB, HDMI, DP / 키보드·마우스·멀티복구 포함</li><li>50대 기준 참고 합계: 60,775,000원 (OS·설치비 옵션 별도 확인)</li>
+                      <li>계약·구분: 다수공급자계약(MAS) · 중소기업 (강원 춘천시)</li><li>포트: USB, PS/2, DVI, D-SUB, HDMI, DP / 키보드·마우스·멀티복구 포함</li><li>48대 기준 참고 합계: 58,344,000원 (OS·설치비 옵션 별도 확인)</li>
                     </ul>
                   </details>
                 </div>
@@ -1722,7 +1718,7 @@
                   <dl class="vc-meta">
                     <div><dt>식별번호</dt><dd class="mono">26333039</dd></div>
                     <div><dt>단가</dt><dd class="price-val">1,404,900원</dd></div>
-                    <div><dt>예상 합계</dt><dd class="est-val">70,245,000원</dd></div>
+                    <div><dt>예상 합계</dt><dd class="est-val">67,435,200원</dd></div>
                   </dl>
                   <div class="vc-specs-box">
                     <div class="vc-specs-title">핵심 사양</div>
@@ -1733,7 +1729,7 @@
                   <details class="vc-details">
                     <summary>상세 비교 펼치기</summary>
                     <ul class="vc-detail-list">
-                      <li>계약·구분: 다수공급자계약(MAS) · 중소기업 · 대전 유성구 테크노11로(지역업체)</li><li>포트: USB, PS/2, HDMI, DP, DVI, VGA / 키보드·마우스·복구 포함</li><li>50대 기준 참고 합계: 70,245,000원 (OS·설치비 옵션 별도 확인)</li>
+                      <li>계약·구분: 다수공급자계약(MAS) · 중소기업 · 대전 유성구 테크노11로(지역업체)</li><li>포트: USB, PS/2, HDMI, DP, DVI, VGA / 키보드·마우스·복구 포함</li><li>48대 기준 참고 합계: 67,435,200원 (OS·설치비 옵션 별도 확인)</li>
                     </ul>
                   </details>
                 </div>
@@ -1741,7 +1737,7 @@
             
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.29.ver).xlsx</code> / 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
+    ※ 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
   </p>
 </section>
 
@@ -1785,7 +1781,7 @@
                   <dl class="vc-meta">
                     <div><dt>식별번호</dt><dd class="mono">25792442</dd></div>
                     <div><dt>단가</dt><dd class="price-val">1,404,000원</dd></div>
-                    <div><dt>예상 합계</dt><dd class="est-val">37,908,000원</dd></div>
+                    <div><dt>예상 합계</dt><dd class="est-val">35,100,000원</dd></div>
                   </dl>
                   <div class="vc-specs-box">
                     <div class="vc-specs-title">핵심 사양</div>
@@ -1822,7 +1818,7 @@
                   <dl class="vc-meta">
                     <div><dt>식별번호</dt><dd class="mono">26257738</dd></div>
                     <div><dt>단가</dt><dd class="price-val">1,500,000원</dd></div>
-                    <div><dt>예상 합계</dt><dd class="est-val">40,500,000원</dd></div>
+                    <div><dt>예상 합계</dt><dd class="est-val">37,500,000원</dd></div>
                   </dl>
                   <div class="vc-specs-box">
                     <div class="vc-specs-title">핵심 사양</div>
@@ -1858,7 +1854,7 @@
                   <dl class="vc-meta">
                     <div><dt>식별번호</dt><dd class="mono">26178916</dd></div>
                     <div><dt>단가</dt><dd class="price-val">1,531,000원</dd></div>
-                    <div><dt>예상 합계</dt><dd class="est-val">41,337,000원</dd></div>
+                    <div><dt>예상 합계</dt><dd class="est-val">38,275,000원</dd></div>
                   </dl>
                   <div class="vc-specs-box">
                     <div class="vc-specs-title">핵심 사양</div>
@@ -1869,7 +1865,7 @@
                   <details class="vc-details">
                     <summary>상세 비교 펼치기</summary>
                     <ul class="vc-detail-list">
-                      <li><strong>단가 변동 반영</strong>: 나라장터 12. 28. 조회 단가 1,531,000원 반영 완료 (기존 1,626,000원 대비 -95,000원/대, 27대 -2,565,000원)</li>
+                      <li><strong>단가 변동 반영</strong>: 나라장터 12. 28. 조회 단가 1,531,000원 반영 완료 (기존 1,626,000원 대비 -95,000원/대, 25대 -2,375,000원)</li>
                       <li><strong>계약·구분</strong>: 다수공급자계약(MAS) · 중소기업(중소기업자간경쟁제품)</li>
                       <li><strong>계약번호·납기</strong>: 0024C1303-18-166 · 납품요구일로부터 50일(조달수수료 별도)</li>
                       <li><strong>세부 속성</strong>: 캐시 20MB, LAN 1Gbps, 키보드·광마우스 포함, 복구솔루션 제공, ODD·카드리더 옵션제공</li>
@@ -1895,7 +1891,7 @@
                   <dl class="vc-meta">
                     <div><dt>식별번호</dt><dd class="mono">24502767</dd></div>
                     <div><dt>단가</dt><dd class="price-val">825,100원</dd></div>
-                    <div><dt>예상 합계</dt><dd class="est-val">22,277,700원</dd></div>
+                    <div><dt>예상 합계</dt><dd class="est-val">20,627,500원</dd></div>
                   </dl>
                   <div class="vc-specs-box">
                     <div class="vc-specs-title">핵심 사양</div>
@@ -1906,7 +1902,7 @@
                   <details class="vc-details">
                     <summary>상세 비교 펼치기</summary>
                     <ul class="vc-detail-list">
-                      <li>계약·구분: 다수공급자계약(MAS) · 중소기업 (경북 경산시)</li><li>구성: 키보드·마우스·복구솔루션 포함 · PCIe x16·NVMe x1</li><li>27대 기준 참고 합계: 22,277,700원 (저가형 검토안 · RAM/SSD 용량 유의)</li>
+                      <li>계약·구분: 다수공급자계약(MAS) · 중소기업 (경북 경산시)</li><li>구성: 키보드·마우스·복구솔루션 포함 · PCIe x16·NVMe x1</li><li>25대 기준 참고 합계: 20,627,500원 (저가형 검토안 · RAM/SSD 용량 유의)</li>
                     </ul>
                   </details>
                 </div>
@@ -1927,7 +1923,7 @@
                   <dl class="vc-meta">
                     <div><dt>식별번호</dt><dd class="mono">25664986</dd></div>
                     <div><dt>단가</dt><dd class="price-val">870,050원</dd></div>
-                    <div><dt>예상 합계</dt><dd class="est-val">23,491,350원</dd></div>
+                    <div><dt>예상 합계</dt><dd class="est-val">21,751,250원</dd></div>
                   </dl>
                   <div class="vc-specs-box">
                     <div class="vc-specs-title">핵심 사양</div>
@@ -1938,7 +1934,7 @@
                   <details class="vc-details">
                     <summary>상세 비교 펼치기</summary>
                     <ul class="vc-detail-list">
-                      <li>계약·구분: 다수공급자계약(MAS) · 중소기업 (서울 금천구)</li><li>우선구매인증 7종(우수발명·녹색기술·장애인표준·사회적·품질보증·환경표지·여성)</li><li>27대 기준 참고 합계: 23,491,350원 (16GB/500GB 균형형)</li>
+                      <li>계약·구분: 다수공급자계약(MAS) · 중소기업 (서울 금천구)</li><li>우선구매인증 7종(우수발명·녹색기술·장애인표준·사회적·품질보증·환경표지·여성)</li><li>25대 기준 참고 합계: 21,751,250원 (16GB/500GB 균형형)</li>
                     </ul>
                   </details>
                 </div>
@@ -1946,7 +1942,7 @@
             
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.29.ver).xlsx</code> / 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
+    ※ 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
   </p>
 </section>
 
@@ -1971,7 +1967,7 @@
           <div class="memo-box">
             <span class="memo-tag">협의 메모</span>
             <div class="memo-text">
-              <strong>모니터 73대 확정(12. 28.):</strong> <strong>24″ 72대</strong>(28학급×2 + 교무 6[교감·교무부장 듀얼] + 교담 8[4명 듀얼] + 도서관 1 + 컴퓨터실 교사용 1) + <strong>27″ 1대</strong>(교장실) / 학생용 27대는 선정위 제외·예산 파일에만 유지
+              <strong>모니터 73대 확정(12. 28.):</strong> <strong>24″ 72대</strong>(28학급×2 + 교무 6[교감·교무부장 듀얼] + 교담 8[4명 듀얼] + 도서관 1 + 컴퓨터실 교사용 1) + <strong>27″ 1대</strong>(교장실) / 학생용 24대는 선정위 제외·예산 파일에만 유지
             </div>
           </div>
         
@@ -2036,7 +2032,7 @@
                   <details class="vc-details">
                     <summary>상세 비교 펼치기</summary>
                     <ul class="vc-detail-list">
-                      <li>24″(LS24D402GAKXKR): 피벗/높낮이 스탠드, 현장설치도 · <strong>*정가 200,000원→할인가 165,000원(17.5%, ~2027. 1. 8.)</strong> · 잔여수량 871대(12. 30. G2B).</li><li>27″(LS27D402GAKXKR): 멀티스탠드(HAS·피벗·스위블·틸트) 기본 탑재로 교사 활용성 우수.</li><li>24″ 72대(할인가 기준) + 27″ 1대(교장실) 참고 합계: 12,135,000원 (정가 적용 시 14,655,000원, 학생용 27대 제외).</li>
+                      <li>24″(LS24D402GAKXKR): 피벗/높낮이 스탠드, 현장설치도 · <strong>*정가 200,000원→할인가 165,000원(17.5%, ~2027. 1. 8.)</strong> · 잔여수량 871대(12. 30. G2B).</li><li>27″(LS27D402GAKXKR): 멀티스탠드(HAS·피벗·스위블·틸트) 기본 탑재로 교사 활용성 우수.</li><li>24″ 72대(할인가 기준) + 27″ 1대(교장실) 참고 합계: 12,135,000원 (정가 적용 시 14,655,000원, 학생용 24대 제외).</li>
                     </ul>
                     <div class="vc-source">출처: 나라장터 종합쇼핑몰(25638263, 2026. 12. 30. 확인) · 삼성전자 B2B 공개 사양</div>
                   </details>
@@ -2072,7 +2068,7 @@
                       <li><strong>공통 특성</strong>: 16:9 와이드, 1000:1, 시야각 178°/178°, 프레임리스·프리싱크·플리커프리·블루라이트 차단·OD</li>
                       <li><strong>계약·납기</strong>: MAS · 중소기업 · 30일 · 중국산(Panel/AD Board 중국) · 인증 9종</li>
                       <li><strong>계약번호</strong>: 24″ R26TA02059169-00-2 / 27″ R26TA02059169-00-3</li>
-                      <li><strong>참고 합계</strong>: 24″ 72대 + 27″ 1대(교장실) 기준 17,560,000원 (학생용 27대 제외)</li>
+                      <li><strong>참고 합계</strong>: 24″ 72대 + 27″ 1대(교장실) 기준 17,560,000원 (학생용 24대 제외)</li>
                     </ul>
                     <div class="vc-source">출처: 나라장터 종합쇼핑몰(25820663 · 25820662, 2026. 12. 28. 확인)</div>
                   </details>
@@ -2105,7 +2101,7 @@
                   <details class="vc-details">
                     <summary>상세 비교 펼치기</summary>
                     <ul class="vc-detail-list">
-                      <li>계약·구분: 다수공급자계약(MAS) · 중소기업 (경기 하남시)</li><li>정가: 24″ 149,000원 / 27″ 199,000원 → 나라장터 5% 할인 적용가</li><li>24″ 72대 + 27″ 1대(교장실) 기준 참고 합계: 10,380,650원 (학생용 27대 제외)</li>
+                      <li>계약·구분: 다수공급자계약(MAS) · 중소기업 (경기 하남시)</li><li>정가: 24″ 149,000원 / 27″ 199,000원 → 나라장터 5% 할인 적용가</li><li>24″ 72대 + 27″ 1대(교장실) 기준 참고 합계: 10,380,650원 (학생용 24대 제외)</li>
                     </ul>
                   </details>
                 </div>
@@ -2137,7 +2133,7 @@
                   <details class="vc-details">
                     <summary>상세 비교 펼치기</summary>
                     <ul class="vc-detail-list">
-                      <li>계약·구분: 다수공급자계약(MAS) · 중소기업 (서울 강서구)</li><li>2424FS: 논글레어·3.1kg / 2796 IPS: 보더리스·4.3kg</li><li>24″ 72대 + 27″ 1대(교장실) 기준 참고 합계: 12,079,000원 (학생용 27대 제외)</li>
+                      <li>계약·구분: 다수공급자계약(MAS) · 중소기업 (서울 강서구)</li><li>2424FS: 논글레어·3.1kg / 2796 IPS: 보더리스·4.3kg</li><li>24″ 72대 + 27″ 1대(교장실) 기준 참고 합계: 12,079,000원 (학생용 24대 제외)</li>
                     </ul>
                   </details>
                 </div>
@@ -2145,7 +2141,7 @@
             
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.29.ver).xlsx</code> / 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
+    ※ 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
   </p>
 </section>
 
@@ -2363,7 +2359,7 @@
     </article>
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.29.ver).xlsx</code> / 2026. 12. 29. 행정실장님 회신 반영(1안 확정, 한국크레아 MAS 포함 + 제3자단가 4종). 세부 규격서는 계약 전 최종 대조 필수.
+    ※ 2026. 12. 29. 행정실장님 회신 반영(1안 확정, 한국크레아 MAS 포함 + 제3자단가 4종). 세부 규격서는 계약 전 최종 대조 필수.
   </p>
 </section>
 
@@ -2566,7 +2562,7 @@
             
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.29.ver).xlsx</code> / 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
+    ※ 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
   </p>
 </section>
 
@@ -2771,7 +2767,7 @@
             
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.29.ver).xlsx</code> / 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
+    ※ 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
   </p>
 </section>
 
@@ -2969,7 +2965,7 @@
             
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.29.ver).xlsx</code> / 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
+    ※ 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
   </p>
 </section>
 
@@ -3175,7 +3171,7 @@
               </article>
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.30.ver).xlsx</code> / 사양 출처: 2026. 12. 30. 나라장터 쇼핑몰(shop.g2b.go.kr) 실조회.
+    ※ 사양 출처: 2026. 12. 30. 나라장터 쇼핑몰(shop.g2b.go.kr) 실조회.
   </p>
 </section>
 
@@ -3377,7 +3373,7 @@
               </article>
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.30.ver).xlsx</code> / 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
+    ※ 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
   </p>
 </section>
 
@@ -3572,7 +3568,7 @@
             
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.29.ver).xlsx</code> / 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
+    ※ 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
   </p>
 </section>
 
@@ -3766,7 +3762,7 @@
             
   </div>
   <p class="footnote item-footnote">
-    ※ 단가·식별번호 출처: <code>용계초_물품선정위원회_14품목_개정안반영(12.29.ver).xlsx</code> / 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
+    ※ 사양 출처: 2026. 12. 28. 제조사·공공조달 공개 정보(미확인 항목은 계약 전 나라장터 규격서로 반드시 대조).
   </p>
 </section>
 
